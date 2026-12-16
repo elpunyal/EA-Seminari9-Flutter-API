@@ -1,4 +1,5 @@
 # Seminari 9: API REST para el BackOffice de Flutter
+video explicatiu: https://drive.google.com/file/d/1zw4Okb0USb7PAOALjNxXjeSVptfx0cbH/view?usp=drive_link
 
 API REST de ejemplo con dos recursos, **autores** y **libros**, organizada en capas
 (rutas, middleware, controllers, services y models). Es la misma API del Seminario 5, reutilizada como backend del BackOffice de Flutter (Seminario 9). Es la base sobre la que el equipo
